@@ -1,0 +1,43 @@
+{
+    "applicationId": "com.discord",
+    "applicationName": "Discord",
+    "author": "Simple Web Wrapper",
+    "description": "Discord",
+    "applicationIcon": "./resources/icon.png",
+    "version": "1.0.0",
+    "defaultMode": "window",
+    "port": 0,
+    "url": "https://discord.com/channels/@me",
+    "enableServer": true,
+    "enableNativeAPI": true,
+    "tokenSecurity": "one-time",
+    "logging": {
+        "enabled": true,
+        "writeToLogFile": false
+    },
+    "modes": {
+        "window": {
+            "title": "Discord",
+            "width": 1200,
+            "height": 700,
+            "minWidth": 400,
+            "minHeight": 200,
+            "icon": "/resources/icon.png",
+            "enableInspector": true,
+            "openInspectorOnStartup": false,
+            "resizable": true,
+            "useSavedState": false,
+            "exitProcessOnClose": false,
+            "injectClientLibrary": true,
+            "injectScript": "/resources/client.js"
+        }
+    },
+    "cli": {
+        "binaryName": "simple-wrapper",
+        "resourcesPath": "/resources/",
+        "extensionsPath": "/extensions/",
+        "clientLibrary": "/resources/neutralino.js",
+        "binaryVersion": "6.8.0",
+        "clientVersion": "6.8.0"
+    }
+}
