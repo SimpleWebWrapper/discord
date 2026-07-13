@@ -4,9 +4,9 @@ Neutralino.events.on("trayMenuItemClicked", (e) => {
     switch (e.detail.id) {
         case "SHOW":
             Neutralino.window.show();
+            Neutralino.window.unminimize();
             break;
         case "QUIT":
-            // Exit the application
             Neutralino.app.exit();
             break;
     }
