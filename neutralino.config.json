@@ -15,6 +15,21 @@
         "enabled": true,
         "writeToLogFile": false
     },
+    "nativeAllowList": [
+        "filesystem.getStats",
+        "filesystem.appendFile",
+        "filesystem.readFile",
+        "filesystem.openFile",
+        "filesystem.updateOpenedFile",
+        "filesystem.remove",
+        "os.execCommand",
+        "os.showMessageBox",
+        "os.setTray",
+        "window.show",
+        "window.hide",
+        "window.unminimize",
+        "app.exit"
+    ],
     "modes": {
         "window": {
             "title": "Discord",
